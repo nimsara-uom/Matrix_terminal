@@ -11,7 +11,7 @@ export type HistoryEntry = {
 
 const getTimeBasedGreeting = (): CommandResult[] => {
   const hour = new Date().getHours();
-  const name = 'Nimsara';
+  const name = 'KodX';
 
   let timeGreeting = '';
   let quote = '';
@@ -82,9 +82,9 @@ const getTimeBasedGreeting = (): CommandResult[] => {
 
 const ABOUT_TEXT = `
   ┌─────────────────────────────────────────────────────────┐
-  │  NIMSARA TERMINAL  ·  Powered by Iron Matrix OS v2.0.7  │
+  │  KodX TERMINAL  ·  Powered by Iron Matrix OS v2.0.7     │
   │─────────────────────────────────────────────────────────│
-  │  Operator    : Nimsara                                  │
+  │  Operator    : KodX                                     │
   │  Interface   : Holographic HUD + Matrix Grid            │
   │  Status      : ONLINE & OPERATIONAL                     │
   │  Clearance   : LEVEL 9 — UNRESTRICTED                   │
@@ -174,7 +174,7 @@ export const processCommand = (
   if (cmd === 'whoami') {
     return [
       { type: 'output', content: '  ┌───────────────────────────────┐' },
-      { type: 'output', content: '  │  Operator  : Nimsara          │' },
+      { type: 'output', content: '  │  Operator  : KodX             │' },
       { type: 'output', content: '  │  Role      : System Architect  │' },
       { type: 'output', content: '  │  Clearance : OMEGA CLASS       │' },
       { type: 'output', content: '  │  Status    : LEGENDARY         │' },

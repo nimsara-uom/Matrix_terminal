@@ -9,12 +9,12 @@ interface TerminalProps {
 }
 
 const BOOT_LINES = [
-  '  Initializing NIMSARA OS...',
+  '  Initializing KodX OS...',
   '  Loading Iron Matrix kernel... ████████████████ 100%',
   '  Mounting HUD subsystems...',
   '  Establishing secure connection... OK',
   '  Neural interface calibrated.',
-  '  Welcome, Nimsara. Type "hello" to begin.',
+  '  Welcome, KodX. Type "hello" to begin.',
 ];
 
 const Terminal = ({ matrixOn, setMatrixOn }: TerminalProps) => {
@@ -115,7 +115,7 @@ const Terminal = ({ matrixOn, setMatrixOn }: TerminalProps) => {
             <span className="t-dot t-dot--yellow" />
             <span className="t-dot t-dot--green" />
           </div>
-          <span className="terminal-header__title">NIMSARA TERMINAL — IRON MATRIX OS</span>
+          <span className="terminal-header__title">KodX TERMINAL — IRON MATRIX OS</span>
           <span className="terminal-header__status">● LIVE</span>
         </div>
 
@@ -132,7 +132,7 @@ const Terminal = ({ matrixOn, setMatrixOn }: TerminalProps) => {
             <div key={entry.id} className="terminal-entry">
               {entry.input !== '__scan__' && (
                 <div className="terminal-line terminal-line--input">
-                  <span className="prompt">NIMSARA&nbsp;›&nbsp;</span>
+                  <span className="prompt">KodX&nbsp;›&nbsp;</span>
                   {entry.input}
                 </div>
               )}
@@ -145,7 +145,7 @@ const Terminal = ({ matrixOn, setMatrixOn }: TerminalProps) => {
           {/* Input line */}
           {booted && (
             <div className="terminal-line terminal-line--active">
-              <span className="prompt">NIMSARA&nbsp;›&nbsp;</span>
+              <span className="prompt">KodX&nbsp;›&nbsp;</span>
               <div className="terminal-input-wrapper">
                 <span className="terminal-typed">{input}</span>
                 <span className="terminal-cursor" />

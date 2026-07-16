@@ -24,7 +24,7 @@ const HudFrame = () => {
       <div className="hud-topbar">
         <div className="hud-topbar__left">
           <span className="hud-dot hud-dot--active" />
-          <span className="hud-label">NIMSARA&nbsp;OS</span>
+          <span className="hud-label">KodX&nbsp;OS</span>
           <span className="hud-label hud-label--dim">v2.0.7</span>
         </div>
         <div className="hud-topbar__center">

@@ -1,73 +1,48 @@
-# React + TypeScript + Vite
+# KodX Terminal 🟢
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+> *A Matrix-style terminal running in your browser.*
+> * Nothing 
+```
+  Initializing KodX OS...
+  Loading Iron Matrix kernel... ████████████████ 100%
+  Welcome, KodX. Type "hello" to begin.
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## What is this?
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+A personal, Iron Man-inspired hacker terminal that lives in the browser. It's got falling Matrix rain in the background, a command-line interface you can actually type into.
+
+Built purely for fun. No serious purpose. Just cool.
+
+---
+
+## Commands
+
+| Command | What it does |
+|---------|-------------|
+| `hello` | Get a personalized greeting |
+| `about` | Who/what is KodX |
+| `whoami` | Your operator profile |
+| `help` | List all commands |
+| `matrix` | Toggle the Matrix rain |
+| `clear` | Clear the terminal |
+| `quote` | Drop a random motivational line |
+| `scan` | Run a dramatic system scan |
+| `time` | Current time & date |
+
+---
+
+## Run it locally
+
+```bash
+npm install
+npm run dev
 ```
+
+Then open [http://localhost:5173](http://localhost:5173) and vibe.
+
+---
+
+*Powered by caffeine and late nights.*
