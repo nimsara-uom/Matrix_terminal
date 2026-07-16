@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Orbitron:wght@400;500;700;900&display=swap');
+
+:root {
+  --matrix-green: #0f0;
+  --matrix-dark: #001100;
+  --hud-cyan: #00f3ff;
+  --hud-blue: #0088ff;
+  --hud-gold: #ffcc00;
+  --hud-bg: rgba(0, 20, 30, 0.7);
+  --hud-border: rgba(0, 243, 255, 0.5);
+  
+  --font-term: 'Fira Code', monospace;
+  --font-hud: 'Orbitron', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #000;
+  color: var(--hud-cyan);
+  font-family: var(--font-term);
+  overflow: hidden;
+  user-select: none;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* Animations */
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+@keyframes pulse-glow {
+  0% { box-shadow: 0 0 10px var(--hud-cyan), inset 0 0 10px var(--hud-cyan); }
+  50% { box-shadow: 0 0 20px var(--hud-cyan), inset 0 0 20px var(--hud-cyan); }
+  100% { box-shadow: 0 0 10px var(--hud-cyan), inset 0 0 10px var(--hud-cyan); }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes rotate-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes rotate-slow-reverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
