@@ -1,0 +1,207 @@
+/* ─── HUD Frame Styles ─────────────────────────────────────────────── */
+
+.hud-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Scanline sweep */
+.hud-scanline {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(to right, transparent, rgba(0, 243, 255, 0.15), transparent);
+  animation: scanline 6s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes scanline {
+  0%   { top: 0%; }
+  100% { top: 100%; }
+}
+
+/* ─── Corners ─────────────────────────────────────────────────────── */
+.hud-corner {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+}
+.hud-corner--tl { top: 12px;    left: 12px;    border-top: 2px solid var(--hud-cyan); border-left: 2px solid var(--hud-cyan); }
+.hud-corner--tr { top: 12px;    right: 12px;   border-top: 2px solid var(--hud-cyan); border-right: 2px solid var(--hud-cyan); }
+.hud-corner--bl { bottom: 12px; left: 12px;    border-bottom: 2px solid var(--hud-cyan); border-left: 2px solid var(--hud-cyan); }
+.hud-corner--br { bottom: 12px; right: 12px;   border-bottom: 2px solid var(--hud-cyan); border-right: 2px solid var(--hud-cyan); }
+.hud-corner { box-shadow: inset 0 0 8px rgba(0,243,255,0.15); animation: pulse-glow 3s ease-in-out infinite; }
+.hud-corner--tr, .hud-corner--bl { animation-delay: 1.5s; }
+
+/* ─── Top Bar ─────────────────────────────────────────────────────── */
+.hud-topbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 80px;
+  border-bottom: 1px solid rgba(0, 243, 255, 0.2);
+  background: linear-gradient(to bottom, rgba(0, 20, 40, 0.7), transparent);
+}
+
+.hud-topbar__left,
+.hud-topbar__right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hud-topbar__center {
+  display: flex;
+  align-items: center;
+}
+
+/* ─── Bottom Bar ──────────────────────────────────────────────────── */
+.hud-bottombar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 80px;
+  border-top: 1px solid rgba(0, 243, 255, 0.2);
+  background: linear-gradient(to top, rgba(0, 20, 40, 0.7), transparent);
+}
+
+.hud-bottombar__stat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hud-bottombar__center {
+  display: flex;
+  align-items: center;
+}
+
+/* ─── Left Sidebar ────────────────────────────────────────────────── */
+.hud-sidebar {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.hud-sidebar--left {
+  left: 18px;
+}
+
+.hud-data-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+/* ─── Labels & Dots ───────────────────────────────────────────────── */
+.hud-label {
+  font-family: var(--font-hud);
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--hud-cyan);
+  text-transform: uppercase;
+  text-shadow: 0 0 8px var(--hud-cyan);
+}
+.hud-label--dim   { color: rgba(0, 243, 255, 0.4); text-shadow: none; }
+.hud-label--gold  { color: var(--hud-gold); text-shadow: 0 0 8px var(--hud-gold); }
+
+.hud-clock {
+  font-family: var(--font-hud);
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--hud-cyan);
+  text-shadow: 0 0 10px var(--hud-cyan);
+}
+
+.hud-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+.hud-dot--active { background: var(--hud-cyan); box-shadow: 0 0 8px var(--hud-cyan); animation: blink 2s ease-in-out infinite; }
+.hud-dot--warn   { background: var(--hud-gold); box-shadow: 0 0 8px var(--hud-gold); animation: blink 1.4s ease-in-out infinite; }
+
+/* ─── Bars ────────────────────────────────────────────────────────── */
+.hud-bar {
+  width: 80px;
+  height: 4px;
+  background: rgba(0,243,255,0.12);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.hud-bar__fill {
+  height: 100%;
+  background: linear-gradient(to right, var(--hud-blue), var(--hud-cyan));
+  box-shadow: 0 0 6px var(--hud-cyan);
+  border-radius: 2px;
+}
+.hud-bar__fill--gold {
+  background: linear-gradient(to right, #cc8800, var(--hud-gold));
+  box-shadow: 0 0 6px var(--hud-gold);
+}
+
+.hud-mini-bar {
+  width: 50px;
+  height: 3px;
+  background: rgba(0,243,255,0.1);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.hud-mini-bar__fill {
+  height: 100%;
+  background: linear-gradient(to right, var(--hud-blue), var(--hud-cyan));
+  box-shadow: 0 0 4px var(--hud-cyan);
+  border-radius: 2px;
+}
+
+/* ─── Arcs & Rings ────────────────────────────────────────────────── */
+.hud-pulse-dot {
+  animation: blink 1.5s ease-in-out infinite;
+}
+
+.hud-ring-svg {
+  animation: rotate-slow 6s linear infinite;
+}
+.hud-ring-outer {
+  transform-origin: center;
+}
+.hud-ring-inner {
+  transform-origin: center;
+  animation: rotate-slow-reverse 4s linear infinite;
+}
+
+@keyframes pulse-glow {
+  0%   { opacity: 0.6; }
+  50%  { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.2; }
+}
+@keyframes rotate-slow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes rotate-slow-reverse {
+  from { transform: rotate(360deg); }
+  to   { transform: rotate(0deg); }
+}
